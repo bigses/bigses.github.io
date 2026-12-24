@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂vs中国美国_三国文化象征对比_传统文化认知解析</title>
+<meta name="description" content="天堂vs中国美国主题网站，从文化象征、生活方式、价值观念与当代传播四个角度，解析天堂、中国、美国的文化认知差异与共通之处。">
+<meta name="keywords" content="天堂vs中国美国,天堂,中国,美国,文化对比,传统文化,生活方式">
+<meta name="author" content="天堂vs中国美国">
+<meta property="og:title" content="天堂vs中国美国_三国文化象征对比_传统文化认知解析">
+<meta property="og:description" content="从文化象征、生活方式与价值观念切入，解析天堂、中国与美国的文化认知差异。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134658;
+  --brand-soft:#8fd3e8;
+  --accent:#e07a5f;
+  --accent-soft:#f6d6c8;
+  --bg:#f4f8fa;
+  --surface:#ffffff;
+  --surface-2:#eaf3f7;
+  --ink:#16262e;
+  --ink-2:#41565f;
+  --line:#d3e2e8;
+  --shadow:0 10px 30px rgba(19,70,88,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.35rem);
+  font-weight:800;color:var(--brand-deep);letter-spacing:.04em;
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-2);transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--surface-2);color:var(--brand-deep);outline:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-deep);
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand-soft);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#2a8ea8);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.16;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.2rem,5vw,4rem)}
+.hero h1{max-width:22ch}
+.hero .lede{max-width:60ch;font-size:clamp(1rem,1.6vw,1.12rem);color:#e2f1f6}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,box-shadow .25s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,95,.35)}
+.btn-primary:hover{background:#cf6a50;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  margin-top:2.4rem;max-width:640px;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:#fff}
+.stat span{font-size:.82rem;color:#cfe7ef}
+
+/* Sections */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--surface)}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--surface-2);padding:.28rem .75rem;border-radius:999px;margin-bottom:.8rem;
+  font-weight:700;
+}
+.lead{color:var(--ink-2)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(19,70,88,.16);border-color:var(--brand-soft)}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0}
+.card p{font-size:.94rem;color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a3f2c;font-weight:600;
+}
+.meta-line{font-size:.8rem;color:#6d858f}
+
+/* Compare table */
+.compare{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.95rem}
+.compare th,.compare td{padding:.9rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--brand-deep);color:#fff;font-weight:600}
+.compare tbody tr:nth-child(even){background:var(--surface-2)}
+.compare tbody tr:last-child td{border-bottom:none}
+.compare td:first-child{font-weight:700;color:var(--brand-deep);white-space:nowrap}
+
+/* Filter / Search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px}
+.search-input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-size:.92rem;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand-soft);outline-offset:1px;border-color:var(--brand)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.1rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.84rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-soft);outline-offset:2px}
+.empty-msg{padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--surface-2);border-radius:var(--radius);display:none}
+
+/* Article list */
+.article-list{display:grid;gap:1rem}
+.article-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:border-color .25s,transform .25s;
+}
+.article-item:hover{border-color:var(--brand-soft);transform:translateY(-2px)}
+.article-item h3{font-size:1.05rem;margin-bottom:.35rem}
+.article-item p{font-size:.92rem;color:var(--ink-2);margin-bottom:.6rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-soft);outline-offset:2px}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-soft);outline-offset:-2px}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#cfe4ec;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer a{color:#b9d9e5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(19,70,88,.3);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:2px solid var(--brand-soft);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;z-index:80;opacity:0;pointer-events:none;transition:all .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;padding:.6rem 4%;gap:.2rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+  .compare{font-size:.86rem}
+  .compare th,.compare td{padding:.65rem .6rem}
+  .footer-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .container{width:94%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂vs中国美国",
+  "url":"https://example.com/tiantang-vs-china-usa",
+  "description":"天堂vs中国美国主题网站，从文化象征、生活方式、价值观念与当代传播四个角度，解析天堂、中国、美国的文化认知差异与共通之处。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"天堂vs中国美国",
+    "logo":"https://example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">天堂vs中国<span>美国</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#culture">文化象征</a></li>
+        <li><a href="#compare">三方对照</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#insight">观点与资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <p class="eyebrow">文化观察 · 三方视角</p>
+    <h1 id="hero-title">天堂vs中国美国：一场关于文化象征与生活观念的对照</h1>
+    <p class="lede">当“天堂”作为精神意象被反复讨论，中国与美国作为两种现实生活方式被并置比较，真正值得追问的不是优劣，而是各自如何理解秩序、家庭、时间与幸福。本站以天堂vs中国美国为主题，提供冷静、扎实的文化解析。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#compare">进入三方对照</a>
+      <a class="btn btn-ghost" href="#insight">阅读最新观点</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>3</b><span>文化坐标：天堂 / 中国 / 美国</span></div>
+      <div class="stat"><b>18</b><span>篇主题解析与观察</span></div>
+      <div class="stat"><b>4</b><span>维度：象征·生活·价值·传播</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="culture">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Culture</p>
+      <h2>文化象征：三种秩序想象</h2>
+      <p class="lead">“天堂”在中文语境中常指向圆满、安宁与因果秩序；中国式生活强调家族延续与集体和谐；美国式生活则突出个人选择与机会流动。天堂vs中国美国的讨论，本质上是在比较三种对美好秩序的不同想象。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="云层与光线构成的天堂意象，象征安宁与圆满" loading="lazy">
+        <div class="card-body">
+          <span class="tag">天堂意象</span>
+          <h3>天堂：可望的圆满秩序</h3>
+          <p>天堂并非地理，而是一种价值终点。它强调善有归处、苦有回报，稳定、清净与互不相扰构成其核心气质。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=70" alt="中国传统建筑屋檐与庭院，体现家族与礼序文化" loading="lazy">
+        <div class="card-body">
+          <span class="tag">中国视角</span>
+          <h3>中国：关系中的安顿</h3>
+          <p>中国式幸福往往落在家庭、节日与人情往来里。人与人的关系网络既是约束，也是安全感来源。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=800&q=70" alt="城市天际线与远山，象征美国式个体与机会想象" loading="lazy">
+        <div class="card-body">
+          <span class="tag">美国视角</span>
+          <h3>美国：选择中的自我</h3>
+          <p>美国式叙事强调个体奋斗与重新开始。幸福被理解为自主选择权，代价则是孤独感与不确定性。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="compare">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Compare</p>
+      <h2>三方对照：从时间观到幸福观</h2>
+      <p class="lead">把天堂、中国、美国放在同一张表上，差异会更清晰。这张对照表并非排名，而是帮助读者理解天堂vs中国美国各自的内在逻辑。</p>
+    </div>
+    <table class="compare">
+      <thead>
+        <tr><th scope="col">维度</th><th scope="col">天堂意象</th><th scope="col">中国</th><th scope="col">美国</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>时间观</td><td>永恒，超越线性时间</td><td>循环与延续，重传承</td><td>向前，重下一季与下一次机会</td></tr>
+        <tr><td>关系观</td><td>安宁共处，互不侵扰</td><td>亲缘与社群，关系即资源</td><td>契约与个体，边界清晰</td></tr>
+        <tr><td>幸福观</td><td>无苦无扰的圆满</td><td>家庭安稳、四时有序</td><td>自由选择、自我实现</td></tr>
+        <tr><td>秩序来源</td><td>善恶因果</td><td>礼俗与共识</td><td>规则与法律</td></tr>
+        <tr><td>当代困境</td><td>难以抵达的理想</td><td>关系压力与内卷感</td><td>孤立感与意义焦虑</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="life">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Lifestyle</p>
+      <h2>生活方式：餐桌、节日与日常节奏</h2>
+      <p class="lead">天堂vs中国美国最直观的差异，藏在日常节奏里。中国式生活强调团聚与节令，美国式生活强调效率与个人空间，而对天堂的想象则常常是两者的“减压版”。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="中式家庭围桌聚餐，体现团圆与节令文化" loading="lazy">
+        <div class="card-body">
+          <h3>中国式日常：节令与团聚</h3>
+          <p>一顿团圆饭、一次清明返乡、一场春节聚会，构成了中国人对安稳的直觉。中国的生活美学在于把时间过成循环。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="开放式办公与个人工作空间，体现美国式效率文化" loading="lazy">
+        <div class="card-body">
+          <h3>美国式日常：效率与边界</h3>
+          <p>预约制、周末家庭时间、清晰的公私界限，让美国式生活显得利落。天堂vs中国美国的比较中，它代表另一种秩序感。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="晨雾中的山谷，象征对安宁天堂的向往" loading="lazy">
+        <div class="card-body">
+          <h3>天堂式日常：减法的生活</h3>
+          <p>少一些比较，多一些留白。对天堂的向往，其实是对日常生活做减法的冲动，这一点在中国与美国都能找到共鸣。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="insight">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Insights</p>
+      <h2>观点与资讯：天堂vs中国美国的持续观察</h2>
+      <p class="lead">以下内容围绕天堂vs中国美国展开，可按标签筛选或关键词搜索，点击点赞与收藏可记录你的阅读状态。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索观点</label>
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索：天堂 / 中国 / 美国 / 家庭 / 效率">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="天堂" type="button">天堂</button>
+        <button class="chip" data-tag="中国" type="button">中国</button>
+        <button class="chip" data-tag="美国" type="button">美国</button>
+        <button class="chip" data-tag="家庭" type="button">家庭</button>
+      </div>
+    </div>
+
+    <div class="article-list" id="articleList">
+      <article class="article-item" data-tags="天堂 中国 家庭">
+        <span class="tag">文化解析</span>
+        <h3>为什么中国人谈天堂，先想到的是团圆</h3>
+        <p>在天堂vs中国美国的比较中，中国人对天堂的想象常与家庭团聚重叠。这并非偶然，而是宗族记忆与节日传统共同塑造的结果。</p>
+        <div class="article-actions">
+          <button class="mini-btn like-btn" type="button" data-count="126">👍 点赞 <span class="num">126</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          <button class="mini-btn share-btn" type="button">分享链接</button>
+        </div>
+      </article>
+      <article class="article-item" data-tags="美国 天堂">
+        <span class="tag">社会观察</span>
+        <h3>美国式幸福：可选择的自由与不可回避的孤独</h3>
+        <p>美国文化把幸福建立在“选择权”上。天堂vs中国美国在这一维度的差别，是自由的价值与代价如何被同时承担。</p>
+        <div class="article-actions">
+          <button class="mini-btn like-btn" type="button" data-count="98">👍 点赞 <span class="num">98</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          <button class="mini-btn share-btn" type="button">分享链接</button>
+        </div>
+      </article>
+      <article class="article-item" data-tags="中国 美国">
+        <span class="tag">比较研究</span>
+        <h3>餐桌上的两种秩序：圆桌与长桌</h3>
+        <p>圆桌强调共享与均等，长桌强调位置与流程。天堂vs中国美国在餐桌细节上的差异，映射出各自对关系的理解。</p>
+        <div class="article-actions">
+          <button class="mini-btn like-btn" type="button" data-count="73">👍 点赞 <span class="num">73</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          <button class="mini-btn share-btn" type="button">分享链接</button>
+        </div>
+      </article>
+      <article class="article-item" data-tags="天堂 美国 家庭">
+        <span class="tag">生活随笔</span>
+        <h3>周末的两种安排：一起做事，还是各自安静</h3>
+        <p>中国家庭倾向用共同活动确认关系，美国家庭倾向保留个人时间。天堂式的理想状态，或许介于两者之间。</p>
+        <div class="article-actions">
+          <button class="mini-btn like-btn" type="button" data-count="64">👍 点赞 <span class="num">64</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          <button class="mini-btn share-btn" type="button">分享链接</button>
+        </div>
+      </article>
+      <article class="article-item" data-tags="中国 天堂">
+        <span class="tag">传统视角</span>
+        <h3>从“安”字看中国人的精神底色</h3>
+        <p>“安”字由家与女组成，指向稳定与归属。理解这个字，就理解了中国式天堂想象的关键：心安即归处。</p>
+        <div class="article-actions">
+          <button class="mini-btn like-btn" type="button" data-count="51">👍 点赞 <span class="num">51</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          <button class="mini-btn share-btn" type="button">分享链接</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-msg" id="emptyMsg">没有找到匹配的内容，试试其他关键词或切换标签。</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>常见问题</h2>
+      <p class="lead">关于天堂vs中国美国，读者最常提出的几个问题。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">天堂vs中国美国，这个主题到底在比较什么？</button>
+        <div class="faq-a"><p>它把“天堂”作为精神理想，把中国和美国作为两种现实生活样本放在一起。比较的不是谁更好，而是三种文化如何定义秩序、幸福与归属。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么要把天堂和现实国家放在同一组讨论？</button>
+        <div class="faq-a"><p>因为人对天堂的想象，往往透露出真实生活里最缺的东西。把它与中国、美国的生活方式并置，能更清楚地看到各自的价值偏好与焦虑来源。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">中国式幸福与美国式幸福，最大的区别是什么？</button>
+        <div class="faq-a"><p>中国式幸福更依赖关系与稳定，强调家庭和节令；美国式幸福更依赖选择与流动，强调个体与机会。两者都需要代价：前者可能带来关系压力，后者可能带来孤独感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这种比较会不会陷入刻板印象？</button>
+        <div class="faq-a"><p>有风险，所以本站尽量用“倾向”而非“绝对”来描述。天堂vs中国美国的讨论，更适合当作理解差异的切口，而不是给任何人贴标签。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">普通读者可以怎么使用本站内容？</button>
+        <div class="faq-a"><p>可以按标签筛选感兴趣的方向，用搜索框快速定位主题，并收藏或分享你觉得有价值的解析。所有内容都鼓励你带着自己的经验去对照。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>天堂vs中国美国</h4>
+        <p style="font-size:.9rem;color:#a8c9d6">一个关于文化象征与生活观念的主题站点，用冷静的对照取代情绪化的评判。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#culture">文化象征</a></li>
+          <li><a href="#compare">三方对照</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#insight">观点与资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题关键词</h4>
+        <ul>
+          <li>天堂意象与文化认知</li>
+          <li>中国式家庭与节令</li>
+          <li>美国式个体与效率</li>
+          <li>幸福观比较解析</li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <p style="font-size:.9rem;color:#a8c9d6">本页内容聚焦天堂vs中国美国主题的文化与生活解析，观点仅供参考与交流。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂vs中国美国 · 文化观察主题站</span>
+      <span>内容更新时间：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-item'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag.toLowerCase()) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞 / 收藏 / 分享
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      num.textContent = liked ? base + 1 : base;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该观点' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.article-item').querySelector('h3').textContent;
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){ showToast('复制失败，请手动复制地址'); });
+      }else{
+        showToast('复制失败，请手动复制地址');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  // 导航高亮
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
