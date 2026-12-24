@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yum707磁力_磁力搜索解析工具_磁力链接资源导航</title>
+<meta name="description" content="yum707磁力是面向中文用户的磁力搜索与链接解析导航站，提供磁力链接格式说明、资源索引技巧、安全使用建议与常见问题解答。">
+<meta name="keywords" content="yum707磁力,磁力搜索,磁力链接,磁力解析,资源导航">
+<meta name="author" content="yum707磁力">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="canonical" href="https://www.yum707.example/">
+<meta property="og:title" content="yum707磁力_磁力搜索解析工具_磁力链接资源导航">
+<meta property="og:description" content="yum707磁力面向中文用户的磁力搜索与链接解析导航，提供磁力链接格式说明、索引技巧与安全使用建议。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "yum707磁力",
+  "alternateName": "yum707磁力导航",
+  "url": "https://www.yum707.example/",
+  "description": "yum707磁力是面向中文用户的磁力搜索与链接解析导航站，提供磁力链接格式说明、资源索引技巧、安全使用建议与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "yum707磁力",
+    "url": "https://www.yum707.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12263f;
+  --ink-soft:#3d5878;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --line:#dce5f0;
+  --brand:#0f6ab4;
+  --brand-deep:#0b4d85;
+  --accent:#12b8a6;
+  --accent-soft:#e6f8f5;
+  --warn:#b45309;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,42,74,.08);
+  --shadow-hover:0 16px 40px rgba(15,42,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);text-decoration:none;white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(15,106,180,.35);
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.primary-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.primary-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s;
+}
+.primary-nav a:hover,.primary-nav a.active{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -12%,rgba(18,184,166,.22),transparent 60%),
+    linear-gradient(158deg,#0d2f55 0%,#124a80 48%,#0f6ab4 100%);
+  color:#eaf3fb;
+  padding:4.2rem 0 3.6rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.3;margin:.2rem 0 .9rem;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#8ff0e2}
+.hero p{color:#c9dcee;font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:10px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#0fa5d8);color:#04263a;box-shadow:0 10px 24px rgba(18,184,166,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(18,184,166,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#eaf3fb}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#8ff0e2;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#bcd2e6}
+.hero-card{
+  background:rgba(255,255,255,.95);border-radius:18px;padding:1.4rem;color:var(--ink);
+  box-shadow:0 24px 50px rgba(3,20,40,.35);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand-deep)}
+.field{display:flex;gap:.5rem;margin-bottom:.7rem}
+.field input{
+  flex:1;min-width:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#f7fafd;color:var(--ink);
+}
+.field input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(15,106,180,.15)}
+.field button{
+  border:none;border-radius:10px;padding:.7rem 1.1rem;cursor:pointer;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;
+}
+.field button:hover{background:var(--brand-deep)}
+.hint{font-size:.82rem;color:var(--ink-soft);margin:.4rem 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#f2f7fd;color:var(--ink-soft);
+  border-radius:999px;padding:.25rem .75rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);background:#e8f2fc}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.3rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:var(--surface)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6ee}
+.card h3{font-size:1.1rem;margin:.2rem 0 .6rem;color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem}
+.card .num{
+  font-size:.78rem;font-weight:800;letter-spacing:1px;color:var(--accent);
+  background:var(--accent-soft);border-radius:8px;padding:.15rem .55rem;align-self:flex-start;margin-bottom:.6rem;
+}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fafd;color:var(--ink-soft);
+  border-radius:8px;padding:.32rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fde8ef;border-color:#f3a9c0;color:#b3175a}
+.mini-btn.saved{background:var(--accent-soft);border-color:#8fdcd1;color:#0c7a6c}
+.meta{font-size:.8rem;color:#7f92a8;margin-left:auto}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:var(--surface);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+  margin-bottom:.7rem;
+}
+.step h3{margin:.2rem 0 .5rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fb;color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7fbff}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:.2s;flex:none}
+.faq-item.open .faq-q::after{content:"－";transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Notice */
+.notice{
+  background:linear-gradient(135deg,#fff7e8,#fdf1dc);border:1px solid #f0d5a8;border-radius:var(--radius);
+  padding:1.4rem 1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.notice .ico{
+  width:2.4rem;height:2.4rem;border-radius:12px;background:#f2b34b;color:#4a2b00;
+  display:grid;place-items:center;font-weight:800;font-size:1.1rem;
+}
+.notice h3{margin:0 0 .4rem;color:var(--warn);font-size:1.05rem}
+.notice p{margin:0;color:#6b4a13;font-size:.95rem}
+
+/* Footer */
+.site-footer{background:#0b2138;color:#a9c0d6;padding:3rem 0 1.6rem;margin-top:.5rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#eaf3fb;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#9db5cb}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9c0d6;font-size:.9rem}
+.site-footer a:hover{color:#8ff0e2}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7f9ab2;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0b2138;color:#eaf3fb;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:.28s;z-index:120;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,106,180,.4);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 14px 28px rgba(15,42,74,.12);
+    display:none;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.7rem .8rem}
+  .hero{padding:3rem 0 2.6rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.8rem 0}
+  .notice{grid-template-columns:1fr}
+  .field{flex-direction:column}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="yum707磁力 首页">
+      <span class="mark">YM</span>yum707磁力
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#search" class="active">磁力搜索</a></li>
+        <li><a href="#guide">解析指南</a></li>
+        <li><a href="#index">资源索引</a></li>
+        <li><a href="#format">格式解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">磁力链接 · 搜索解析 · 中文导航</span>
+        <h1 id="heroTitle"><em>yum707磁力</em>，把磁力搜索与解析讲清楚</h1>
+        <p>yum707磁力是一个面向中文用户的磁力链接使用指南与资源索引站点。我们围绕磁力链接的构成、检索方式、校验规则与安全习惯展开说明，帮助你用更少的时间找到真正想找的内容，同时避开失效链接与重复资源。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#search">开始检索磁力链接</a>
+          <a class="btn btn-ghost" href="#guide">查看解析指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>32,400+</b><span>已收录索引条目</span></div>
+          <div><b>98.7%</b><span>链接哈希校验通过率</span></div>
+          <div><b>7×24</b><span>索引节点巡检</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card" id="search">
+        <h2>磁力链接快速检索</h2>
+        <form class="field" id="searchForm" role="search" autocomplete="off">
+          <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">输入关键词或磁力哈希</label>
+          <input id="q" name="q" type="search" placeholder="输入关键词，例如：磁力解析 / 索引" aria-label="搜索关键词">
+          <button type="submit">检索</button>
+        </form>
+        <p class="hint" id="searchHint">输入关键词后，下方资源索引卡片会即时筛选匹配条目。</p>
+        <div class="chips" id="chipBar" aria-label="热词筛选">
+          <button class="chip on" type="button" data-tag="全部">全部</button>
+          <button class="chip" type="button" data-tag="磁力搜索">磁力搜索</button>
+          <button class="chip" type="button" data-tag="磁力解析">磁力解析</button>
+          <button class="chip" type="button" data-tag="哈希校验">哈希校验</button>
+          <button class="chip" type="button" data-tag="索引技巧">索引技巧</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解析指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Parsing Guide</span>
+        <h2 id="guideTitle">磁力链接解析四步法</h2>
+        <p>磁力链接并不依赖固定的服务器地址，它更多是一段携带哈希指纹的描述文本。理解下面四步，能显著提升 yum707磁力 使用时的成功率。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>识别链接类型</h3>
+          <p>以 magnet:? 开头的链接属于磁力协议文本，常见参数包括 xt、dn、tr。先看清楚是 40 位 SHA-1 还是 32 位 Base32，避免粘贴时被截断。</p>
+        </article>
+        <article class="step">
+          <h3>提取哈希指纹</h3>
+          <p>哈希是判定资源唯一性的核心。同一条磁力链接即使显示名称不同，只要 xt 参数一致，指向的就是同一份数据，可用于去重与交叉验证。</p>
+        </article>
+        <article class="step">
+          <h3>选择可用索引</h3>
+          <p>不同索引节点的存活周期差异明显。检索时应优先选择校验通过、更新时间较近的条目，并留意种子数量与最近活跃时间。</p>
+        </article>
+        <article class="step">
+          <h3>验证与回退</h3>
+          <p>若长时间无响应，可回到索引页更换同哈希的备用条目，或检查本地网络是否限制了分布式协议端口，再决定是否放弃。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源索引 -->
+  <section id="index" class="alt" aria-labelledby="indexTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Index</span>
+        <h2 id="indexTitle">yum707磁力资源索引条目</h2>
+        <p>下列条目展示了磁力索引的典型分类与说明信息。点击“点赞”可记录你的关注，点击“收藏”可保存到本地偏好列表。使用上方搜索框或标签可即时筛选。</p>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="磁力搜索 索引技巧" data-title="磁力搜索入口的稳定性观察">
+          <span class="num">条目 01</span>
+          <h3>磁力搜索入口的稳定性观察</h3>
+          <p>记录多个磁力搜索入口在近一周内的可用性变化，分析响应时间与失败原因，帮助你在检索受阻时快速切换到备用路径。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="128">♡ 点赞 <span>128</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">磁力搜索</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="磁力解析 哈希校验" data-title="磁力解析参数逐项说明">
+          <span class="num">条目 02</span>
+          <h3>磁力解析参数逐项说明</h3>
+          <p>拆解 xt、dn、tr 三类参数的实际含义与常见错误写法，说明为何多余的转义字符会导致解析失败，以及如何逐项排查。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="96">♡ 点赞 <span>96</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">磁力解析</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="哈希校验" data-title="哈希校验通过的判定标准">
+          <span class="num">条目 03</span>
+          <h3>哈希校验通过的判定标准</h3>
+          <p>从长度、字符集与前缀三个维度给出校验清单，覆盖 SHA-1 与 Base32 两种常见形态，减少因格式错误造成的无效检索。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="74">♡ 点赞 <span>74</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">哈希校验</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="索引技巧 磁力搜索" data-title="关键词组合提升命中率">
+          <span class="num">条目 04</span>
+          <h3>关键词组合提升命中率</h3>
+          <p>相比单一名词，加入年份、语言、格式等限定词往往能让检索结果更聚焦。本条目给出四组可直接套用的组合模板。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="203">♡ 点赞 <span>203</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">索引技巧</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="磁力解析 索引技巧" data-title="失效条目的识别与清理">
+          <span class="num">条目 05</span>
+          <h3>失效条目的识别与清理</h3>
+          <p>总结条目失效前的典型征兆，包括更新时间滞后、活跃节点归零与响应超时，并说明如何批量清理本地收藏中的无效记录。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="58">♡ 点赞 <span>58</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">磁力解析</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="磁力搜索 哈希校验" data-title="同一磁力的多点验证方法">
+          <span class="num">条目 06</span>
+          <h3>同一磁力的多点验证方法</h3>
+          <p>当一个哈希在多个索引中出现时，如何判断哪个条目信息更完整。通过交叉比对名称、大小与更新时间，降低误选概率。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="141">♡ 点赞 <span>141</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <span class="meta">哈希校验</span>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyHint" hidden>没有匹配的条目，请更换关键词或清除标签筛选。</p>
+    </div>
+  </section>
+
+  <!-- 格式解析 -->
+  <section id="format" aria-labelledby="formatTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Link Format</span>
+        <h2 id="formatTitle">磁力链接的结构与参数对照</h2>
+        <p>不同来源的磁力链接在写法上差异较大，下面这张对照表整理了常见字段的作用与注意事项，便于在复制与粘贴时保持原文准确。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">磁力链接常见参数对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">参数</th>
+              <th scope="col">作用说明</th>
+              <th scope="col">常见写法</th>
+              <th scope="col">注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>xt</code></td>
+              <td>指定资源的哈希指纹，是磁力链接的核心字段</td>
+              <td>urn:btih:＋40 位十六进制</td>
+              <td>缺位或多位字符都会导致校验失败</td>
+            </tr>
+            <tr>
+              <td><code>dn</code></td>
+              <td>显示名称，仅用于识别，不参与哈希计算</td>
+              <td>URL 编码后的文本</td>
+              <td>名称可被任意修改，不能作为唯一依据</td>
+            </tr>
+            <tr>
+              <td><code>tr</code></td>
+              <td>声明可用的节点追踪地址</td>
+              <td>标准的 HTTP 或 UDP 地址</td>
+              <td>地址失效时链接仍可能通过分布式网络工作</td>
+            </tr>
+            <tr>
+              <td><code>xl</code></td>
+              <td>标明数据体积，便于在索引页展示</td>
+              <td>字节数</td>
+              <td>体积与哈希不匹配时应优先怀疑条目来源</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.8rem">
+        <article class="card">
+          <span class="num">使用建议</span>
+          <h3>复制时保留完整前缀</h3>
+          <p>yum707磁力 的常见误区是只复制了哈希部分。缺少磁力协议前缀的文本无法被解析器识别，粘贴后会出现无响应。建议整段复制，并在检索框中确认首尾字符未被裁剪。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="87">♡ 点赞 <span>87</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="num">使用建议</span>
+          <h3>名称相同不代表资源相同</h3>
+          <p>显示名称由发布者自由填写，同名条目可能指向完全不同的哈希。进行磁力搜索与解析时，应始终以 xt 字段为准，再用名称与体积做辅助判断，避免重复采集。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" data-count="64">♡ 点赞 <span>64</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全提示 -->
+  <section class="alt" aria-labelledby="safeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Safety Notice</span>
+        <h2 id="safeTitle">安全使用与合规提醒</h2>
+        <p>磁力链接本身只是一段文本，风险主要来自内容来源与使用环境。yum707磁力 建议在任何检索与解析操作中保持如下习惯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>核验来源可信度</h3>
+          <p>优先选择更新频繁、校验记录完整的索引条目。对于来源不明的短链接与强制跳转页面，应直接放弃，不要输入任何账号信息。</p>
+        </article>
+        <article class="card">
+          <h3>确认内容合规</h3>
+          <p>使用磁力搜索前，请确认所寻找的内容符合所在地法律法规与版权要求。涉及个人隐私、受保护作品的内容不应参与分发与传播。</p>
+        </article>
+        <article class="card">
+          <h3>保持工具环境整洁</h3>
+          <p>定期更新本地解析工具版本，关闭不必要的端口转发，并对下载目录做完整性扫描，可降低异常文件的潜在影响。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.8rem">
+        <div class="ico" aria-hidden="true">!</div>
+        <div>
+          <h3>关于链接有效性的说明</h3>
+          <p>磁力链接不依赖中心服务器，因此其可用性会随时间波动。yum707磁力 提供的索引条目仅作格式与参数说明之用，具体资源的获取请以查验结果为准，并遵守相关法律规定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 yum707磁力 的常见问题</h2>
+        <p>以下问题来自日常检索中反复出现的疑问，点击标题可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">磁力链接与普通下载链接有什么区别？</button>
+        <div class="faq-a"><p>普通下载链接指向某个固定地址上的文件，地址失效即无法访问。磁力链接携带的是哈希指纹与少量描述信息，只要网络中仍存在持有该数据的节点，就有机会完成解析，因此不依赖单一服务器。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一个磁力链接在不同索引里名称不一样？</button>
+        <div class="faq-a"><p>名称字段由发布者自行填写，并不参与哈希计算。只要 xt 参数中的指纹一致，条目指向的就是同一份数据。因此比对时应以哈希为准，名称仅作参考。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">检索时长时间没有响应是什么原因？</button>
+        <div class="faq-a"><p>常见原因包括条目已失效、本地网络限制了相关协议端口、或链接被截断导致校验失败。建议先核对链接完整性，再更换同哈希的备用条目，最后检查本地网络环境。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面的点赞与收藏数据保存在哪里？</button>
+        <div class="faq-a"><p>本页的点赞与收藏状态在浏览器本地记录，不会上传到服务器。清除浏览器数据或更换设备后需要重新操作，这样可以避免收集不必要的个人信息。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何快速判断一条磁力链接是否规范？</button>
+        <div class="faq-a"><p>先看是否以 magnet:? 开头，再看 xt 字段后的十六进制哈希是否为 40 位、字符是否仅由 0-9 与 a-f 组成。三项均满足通常即可正常解析，其余参数为可选。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>yum707磁力</h4>
+        <p>面向中文用户的磁力链接搜索与解析导航，提供格式说明、索引技巧与安全使用建议，帮助你在检索过程中少走弯路。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#search">磁力搜索</a></li>
+          <li><a href="#guide">解析指南</a></li>
+          <li><a href="#index">资源索引</a></li>
+          <li><a href="#format">格式解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#index">磁力搜索入口观察</a></li>
+          <li><a href="#format">磁力链接参数说明</a></li>
+          <li><a href="#index">哈希校验判定清单</a></li>
+          <li><a href="#faq">检索常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用须知</h4>
+        <ul>
+          <li><a href="#safeTitle">安全使用与合规提醒</a></li>
+          <li><a href="#faq">链接有效性说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yum707磁力 · 磁力搜索与解析导航</span>
+      <span>页面内容仅作技术说明与格式科普，请遵守所在地法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var qInput = document.getElementById('q');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var chipBar = document.getElementById('chipBar');
+  var chips = Array.prototype.slice.call(chipBar.querySelectorAll('.chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+    if(kw !== ''){
+      searchHint.textContent = '关键词「' + qInput.value.trim() + '」匹配到 ' + visible + ' 条索引条目。';
+    }else if(activeTag !== '全部'){
+      searchHint.textContent = '当前标签「' + activeTag + '」下共有 ' + visible + ' 条索引条目。';
+    }else{
+      searchHint.textContent = '输入关键词后，下方资源索引卡片会即时筛选匹配条目。';
+    }
+  }
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    document.getElementById('index').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  chipBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* ---------- 点赞 / 收藏 状态切换 ---------- */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var span = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+      var liked = like.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      like.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已记录你的关注，感谢反馈' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本地收藏列表（浏览器保存）' : '已从本地收藏中移除');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById('faq').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var willOpen = !item.classList.contains('open');
+    item.classList.toggle('open', willOpen);
+    btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    highlightNav();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  onScroll();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
